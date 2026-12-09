@@ -1,0 +1,9 @@
+{
+  "appId": "com.mintly.expenses",
+  "appName": "Mintly",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#eef7f1"
+  }
+}

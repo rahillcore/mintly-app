@@ -1,0 +1,16 @@
+{
+  "rules": {
+    "verdant_frost": {
+      "$familyId": {
+        "household": {
+          ".read": true,
+          ".write": true
+        },
+        "personal": {
+          ".read": true,
+          ".write": true
+        }
+      }
+    }
+  }
+}

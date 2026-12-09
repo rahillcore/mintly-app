@@ -1,0 +1,16 @@
+{
+  "name": "Mintly: Expense & Income",
+  "short_name": "Mintly",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#eef7f1",
+  "theme_color": "#2d6a4f",
+  "description": "Minimal frosted pastel-green expense and income manager with Personal and Household profiles.",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

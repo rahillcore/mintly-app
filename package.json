@@ -1,0 +1,19 @@
+{
+  "name": "mintly-expenses",
+  "version": "1.0.0",
+  "description": "Mintly minimal frosted pastel-green expense & income manager APK project",
+  "scripts": {
+    "cap:init-android": "npx cap add android && npx @capacitor/assets generate --android --iconBackgroundColor '#b8d4be' && npx cap sync android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "cap:assets": "npx @capacitor/assets generate --android --iconBackgroundColor '#b8d4be'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/assets": "^3.0.5"
+  }
+}
